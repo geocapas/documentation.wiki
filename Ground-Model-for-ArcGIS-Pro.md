@@ -16,4 +16,4 @@ Some features include
 
 # Acquiring the Ground Model Add-In
 
-Please contact [Geocap](mailto:info@geocap.no) for information on how to get the Ground Model Add-In.
+Please contact [Geocap](mailto:info@geocap.no) for information on how to get the Ground Model Add-In, or visit the [Geocap web page](https://www.geocap.no)
