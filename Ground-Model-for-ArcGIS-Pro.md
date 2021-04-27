@@ -18,3 +18,23 @@ Some features include:
 # Acquiring the Ground Model Add-In
 
 Please contact [Geocap](mailto:info@geocap.no) for information on how to get the Ground Model Add-In, or visit the [Geocap web page](https://www.geocap.no)
+
+# Installation
+
+The Ground Model product consists of two components:
+*) The ArcGIS Pro Add-In
+*) The toolbox, a collection of GP tools.
+
+To  install the Add-In perform one of these actions:
+* Double-click on the Add-In file with the `.esriAddInX` and continue with the install
+* or
+* Place the Add-In file folder that you have assigned as an Add-In folder for Pro. To manage this open ArcGIS Pro and go to _Project -> Add-In Manager -> Options_ and add the directory.
+
+To install the toolbox:
+1) Unzip the toolbox.
+2) In ArcGIS Pro open the Catalog pane.
+3) In the **Toolboxes** item right-click and select **Add toolboxes**.
+4) Select the file `Ground Model.pyt` in the unzipped toolbox folder.
+
+
+
