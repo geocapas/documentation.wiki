@@ -13,7 +13,7 @@ Some features include:
 # Requirements
 
 * ArcGIS Pro 2.7 or later
-* A modern PC capable of running 3D graphics as required by ArcGIS Pro. Please consult the official [requirements] (https://pro.arcgis.com/en/pro-app/latest/get-started/arcgis-pro-system-requirements.htm) for ArcGIS Pro.
+* A modern PC capable of running 3D graphics as required by ArcGIS Pro. Please consult the official [requirements](https://pro.arcgis.com/en/pro-app/latest/get-started/arcgis-pro-system-requirements.htm) for ArcGIS Pro.
 
 # Acquiring the Ground Model Add-In
 
