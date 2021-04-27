@@ -36,5 +36,11 @@ To install the toolbox:
 3) In the **Toolboxes** item right-click and select **Add Toolbox**.
 4) Select the file `Ground Model.pyt` in the unzipped toolbox folder.
 
+To verify the install:
+1) Locate the **Geocap** toolbar along the top edge of the application. Click to open.
+2) Click **New Geocap Scene** to open a new Geocap viewer window.
+3) In the Geocap toolbar click **Add Data** then click **Add data from URL**
+4) In the dialog enter the url https://geocap.geodata.no/arcgis/sharing/servers/4a8bb17c1e9e49918be96061e35c5bf5/rest/services/seismicportal/MapServer/6
+5) The 3D seismic volume should appear in the Geocap viewer
 
 
