@@ -33,7 +33,7 @@ To  install the Add-In perform one of these actions:
 To install the toolbox:
 1) Unzip the toolbox.
 2) In ArcGIS Pro open the Catalog pane.
-3) In the **Toolboxes** item right-click and select **Add toolboxes**.
+3) In the **Toolboxes** item right-click and select **Add Toolbox**.
 4) Select the file `Ground Model.pyt` in the unzipped toolbox folder.
 
 
