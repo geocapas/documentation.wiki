@@ -3,7 +3,7 @@ This is the user guide for the [Geocap](https://www.geocap.no) Ground Model Add-
 # About Ground Model for ArcGIS Pro
 Ground Model for ArcGIS Pro (GM for short) is an Add-In to Esri's ArcGIS Pro. The Add-In and the associated toolbox comes with support for reading, modelling and visualizing data that is used in the geophysical and geotechnical domain.
 
-Some features include
+Some features include:
 
 * Read and visualize seismic SEG-Y files in 2D or 3D.
 * Read and visualize log data like LAS and AGS
@@ -13,6 +13,7 @@ Some features include
 # Requirements
 
 * ArcGIS Pro 2.7 or later
+* A modern PC capable of running 3D graphics as required by ArcGIS Pro. Please consult the official [requirements] (https://pro.arcgis.com/en/pro-app/latest/get-started/arcgis-pro-system-requirements.htm) for ArcGIS Pro.
 
 # Acquiring the Ground Model Add-In
 
