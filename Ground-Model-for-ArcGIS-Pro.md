@@ -55,5 +55,8 @@ We will look at each of these in turn.
 The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**
 1) In the ArcGIS Pro Catalog, locate the **Ground Model** toolbox that you installed during the previous steps in this guide
 2) Expand the toolbox and double-click the **SEG-Y Reader** tool
+3) In the fields:
+ * Most SEG-Y files are big-endian and have EBCDIC textual headers. If unsure, leave these to their default values.
+ * 
 
-## Seismics
+
