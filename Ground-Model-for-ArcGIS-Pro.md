@@ -43,4 +43,17 @@ To verify the install:
 4) In the dialog enter the url https://geocap.geodata.no/arcgis/sharing/servers/4a8bb17c1e9e49918be96061e35c5bf5/rest/services/seismicportal/MapServer/6
 5) The 3D seismic volume should appear in the Geocap viewer
 
+# Loading Data
 
+In the next section we will look at how to load various data types into the GM module. Generally there are two ways to do this:
+1) Load directly from file using one of the GM tools
+2) Start by loading into Pro using the conventional Pro methods, then transfer the data to the GM.
+
+We will look at each of these in turn.
+
+## Loading Seismics
+The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**
+1) In the ArcGIS Pro Catalog, locate the **Ground Model** toolbox that you installed during the previous steps in this guide
+2) Expand the toolbox and double-click the **SEG-Y Reader** tool
+
+## Seismics
