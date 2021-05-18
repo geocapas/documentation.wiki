@@ -133,9 +133,21 @@ The feature classes created by the AGS reader can be viewed in the native 2D map
 
 To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. 
 
-To view the AGS data in the Geocap viewers the following methods are available.
+To view the AGS data in the Geocap 3D viewer:
+1) In the ArcGIS Pro Catalog, locate the  **LOCA** feature class in the AGS. This is the feature class that ends with the word **LOCA** 
+2) Drag-and-drop the **LOCA** feature class onto the Geocap viewer
+3) Open the Geocap **Table-of-contents** by clicking the **Contents** button in the Geocap toolbar.
+4) Expand the borehole items and check the survey type of interest (CPT, HDPH, etc.). Make sure parent items are checked too. The log data should appear in the Geocap viewer. You may right-click any item and click **Zoom To** to position the element in the viewer
+5) Right-click the item representing the log data, like CPT. Click **Settings**. The settings menu will appear.
+6) In the settings menu click the **Symbology Size Attribute** to select which log class to view.
 
-Viewing by 
+You can also view the individual log curves in the dedicated log curve viewer:
+1) Follow the steps above to drag-and-drop the log data into the viewer
+2) In the TOC locate the borehole of interest.
+3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
+
+
+
 
 # Creating ArcGIS Pro scenes
 
