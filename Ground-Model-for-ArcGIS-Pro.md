@@ -43,20 +43,23 @@ To verify the install:
 4) In the dialog enter the url https://geocap.geodata.no/arcgis/sharing/servers/4a8bb17c1e9e49918be96061e35c5bf5/rest/services/seismicportal/MapServer/6
 5) The 3D seismic volume should appear in the Geocap viewer
 
-# Loading Data
+# Loading and viewing data
 
-In the next section we will look at how to load various data types into the GM module. Generally there are two ways to do this:
-1) Load directly from file using one of the GM tools
-2) Start by loading into Pro using the conventional Pro methods, then transfer the data to the GM.
+The following section will go through the steps for loading and viewing data supported by the GM Add-in.
 
-We will look at each of these in turn.
+## Seismics
 
-## Loading Seismics
-The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**
-1) In the ArcGIS Pro Catalog, locate the **Ground Model** toolbox that you installed during the previous steps in this guide
-2) Expand the toolbox and double-click the **SEG-Y Reader** tool
-3) In the fields:
- * Most SEG-Y files are big-endian and have EBCDIC textual headers. If unsure, leave these to their default values.
+
+The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. This tool will create a feature class with each feature corresponding to the survey navigation. Samples, if read, will be created as separate raster files. The feature class will contain a field called `url` that contains the path to these rasters. The default location is within the same geodatabase in which the navigation is created.
+
+1) In the ArcGIS Pro Catalog, locate the **Ground Model** toolbox that you installed during the previous steps in this guide.
+2) Expand the toolbox and double-click the **SEG-Y Reader** tool.
+3) To view the built-in tool documentation click the **?** button. This will provide explanations for the various input fields.
+4) Select the SEG-Y file to be read. Currently only 2D is supported.
+5) Most SEG-Y files have EBCDIC headers and have big-endian byte order. If unsure, leave these to their default values.
+6) The standard shotpoint position is set to `17`.
+
+
  
 
 # Creating ArcGIS  Pro scenes
