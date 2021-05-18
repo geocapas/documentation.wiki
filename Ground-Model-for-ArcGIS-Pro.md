@@ -58,18 +58,20 @@ The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. T
 
 ### Loading seismics
 
-1) In the ArcGIS Pro Catalog, locate the **Ground Model** toolbox that you installed during the previous steps in this guide.
-2) Expand the toolbox and double-click the **SEG-Y Reader** tool.
-3) To view the built-in tool documentation click the **?** button. This will provide explanations for the various input fields.
-4) Select the SEG-Y file(s) to be read. Currently only 2D is supported.
-5) Most SEG-Y files have EBCDIC headers and have big-endian byte order. If unsure, leave these to their default values.
-6) The standard shotpoint position is set to `17`. Technically this could be any location in the file that contains a numerically increasing value. If the shotpoint values are missing from the file, consider using the trace numbering positions `1` or `5` instead.
-7) Common byte positions for the X, Y coordinates are `(181, 185)` or `(73, 77)`.
-8) Click **Run** to execute the tool. Note that reading many SEG-Y files may take a while.
-9) When finished the new feature class should appear.
+1) In the **Ground Model**  toolbox double-click the **SEG-Y Reader** tool.
+2) To view the built-in tool documentation click the **?** button. This will provide explanations for the various input fields.
+3) Select the SEG-Y file(s) to be read. Currently only 2D is supported.
+4) Most SEG-Y files have EBCDIC headers and have big-endian byte order. If unsure, leave these to their default values.
+5) The standard shotpoint position is set to `17`. Technically this could be any location in the file that contains a numerically increasing value. If the shotpoint values are missing from the file, consider using the trace numbering positions `1` or `5` instead.
+6) Common byte positions for the X, Y coordinates are `(181, 185)` or `(73, 77)`.
+7) Click **Run** to execute the tool. Note that reading many SEG-Y files may take a while.
+8) When finished the new feature class should appear.
 
+### Viewing seismic
 
- 
+To view the seismic navigation simply add it to the ArcGIS Pro 2D map. To view the seismic amplitudes in the Geocap 2D/3D viewer either select the navigation in the 2D map or drag-and-drop the navigation feature class directly onto the Geocap viewer. Both steps will be described here.
+
+To view the seismics from 
 
 # Creating ArcGIS  Pro scenes
 
