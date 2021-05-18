@@ -52,12 +52,17 @@ The following section will go through the steps for loading and viewing data sup
 
 The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. This tool will create a feature class with each feature corresponding to the survey navigation. Samples, if read, will be created as separate raster files. The feature class will contain a field called `url` that contains the path to these rasters. The default location is within the same geodatabase in which the navigation is created.
 
+### Loading seismics
+
 1) In the ArcGIS Pro Catalog, locate the **Ground Model** toolbox that you installed during the previous steps in this guide.
 2) Expand the toolbox and double-click the **SEG-Y Reader** tool.
 3) To view the built-in tool documentation click the **?** button. This will provide explanations for the various input fields.
-4) Select the SEG-Y file to be read. Currently only 2D is supported.
+4) Select the SEG-Y file(s) to be read. Currently only 2D is supported.
 5) Most SEG-Y files have EBCDIC headers and have big-endian byte order. If unsure, leave these to their default values.
-6) The standard shotpoint position is set to `17`.
+6) The standard shotpoint position is set to `17`. Technically this could be any location in the file that contains a numerically increasing value. If the shotpoint values are missing from the file, consider using the trace numbering positions `1` or `5` instead.
+7) Common byte positions for the X, Y coordinates are `(181, 185)` or `(73, 77)`.
+8) Click **Run** to execute the tool. Note that reading many SEG-Y files may take a while.
+9) When finished the new feature class should appear.
 
 
  
