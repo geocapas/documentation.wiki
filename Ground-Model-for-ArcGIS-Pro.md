@@ -112,7 +112,30 @@ To view the seismics from selected navigation:
 
 ## AGS Files
 
-AGS is a logfile standard maintained by [AGS](https://www.ags.org.uk/)
+AGS is a logfile standard maintained by the [AGS](https://www.ags.org.uk/). The GM Add-in supports reading and visualizing AGS files. The AGS format is tabular in nature and lends itself easily to transformation into ArcGIS tables and feature classes.
+
+### Loading AGS
+
+To read an AGS file:
+1) In the GM toolbox double click the tool **AGS Reader**
+2) Select the AGS file to read and the target geodatabase.
+3) Click Run. The reader will create feature classes and tables corresponding to each AGS category (LOCA, GEOL, etc) 
+
+The categories in the AGS file that have a meaningful spatial interpretation will be converted to feature classes. Some categories like PROJ, ABBR, and DICT contain metadata and will instead be converted to plain tables.
+
+The most important feature class is the **LCOA** feature class. This feature class contain the locations of the boreholes. AGS files may or may not contain interpretations. 
+
+As a general rule each spatially meaningful category section in the AGS  file (LOCA etc.) is converted to a feature class with measure point being a feature, or row, in the feature class. The columns as are as is. The data in the spatial columns are converted to XYZ  points so that each row is an (X, Y, Z) point with attributes.
+
+### Viewing AGS files
+
+The feature classes created by the AGS reader can be viewed in the native 2D map or 3D scene viewer in ArcGIS Pro as well as in the Geocap viewers.
+
+To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. 
+
+To view the AGS data in the Geocap viewers the following methods are available.
+
+Viewing by 
 
 # Creating ArcGIS Pro scenes
 
