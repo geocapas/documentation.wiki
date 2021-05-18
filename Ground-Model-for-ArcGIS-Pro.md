@@ -25,10 +25,14 @@ The Ground Model product consists of two components:
 *) The ArcGIS Pro Add-In
 *) The toolbox, a collection of GP tools.
 
+## Installing the Add-in
+
 To  install the Add-In perform one of these actions:
 * Double-click on the Add-In file with the `.esriAddInX` and continue with the install
 * or
 * Place the Add-In file folder that you have assigned as an Add-In folder for Pro. To manage this open ArcGIS Pro and go to _Project -> Add-In Manager -> Options_ and add the directory.
+
+## Installing the toolbox
 
 To install the toolbox:
 1) Unzip the toolbox.
