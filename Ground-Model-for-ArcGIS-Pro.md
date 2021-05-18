@@ -86,7 +86,7 @@ View seismic data by **Add Data**:
 5) The seismic line should appear  in the Geocap viewer. You may need to right-click the seismic item and click **Zoom**.
 6) Right-click the TOC item for the seismic line to access more settings.
 
-View seimic data by drag and drop:
+View seismic data by drag and drop:
 1) In the ArcGIS Pro Catalog,  navigate to the seismic feature class
 2) Create a new Geocap viewer window or select an existing one.
 3) Drag and drop the seismic feature class onto the window.
@@ -110,7 +110,11 @@ To view the seismics from selected navigation:
 8) The seismic line should appear  in the Geocap viewer
 9) Right-click the TOC item for the seismic line to access more settings.
 
-# Creating ArcGIS  Pro scenes
+## AGS Files
+
+AGS is a logfile standard maintained by [AGS](https://www.ags.org.uk/)
+
+# Creating ArcGIS Pro scenes
 
 This section describes how to create a native 3D scene in ArcGis PRO containing seismics and multiple surfaces.
 
