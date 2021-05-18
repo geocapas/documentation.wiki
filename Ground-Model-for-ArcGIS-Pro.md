@@ -75,10 +75,14 @@ To view the seismic navigation simply add it to the ArcGIS Pro 2D map as you wou
 To view the seismics from selected navigation:
 1) Add the feature class with the navigation to the 2D map. You can do this by simply drag-and-drop.
 2) Select one or more navigation lines using the built-in selection method in ArcGIS Pro.
-3) Select the **Geocap** toolbar and click **Copy Selection**
+3) Select the **Geocap** toolbar and click **Copy Selection**. Make sure the map window is active.
 3) If not done already, create a new Geocap viewer by clicking **New Geocap Scene** in the **Geocap** toolbar.
 4) Ensure that the Geocap viewer is active by clicking the **Geocap** tab in the viewer.
 5) Click **Paste** in the Geocap toolbar.
+6) Open the Geocap **Table of Contents** (TOC) by cliking **Contents** in the Geocap toolbar.
+7) Expand the layer-level node and check the feature item corresponding to the seismic line.
+8) The seismic line should appear  in the Geocap viewer
+9) Right-click the TOC item for the seismic line to access more settings.
 
 # Creating ArcGIS  Pro scenes
 
