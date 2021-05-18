@@ -67,11 +67,18 @@ The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. T
 7) Click **Run** to execute the tool. Note that reading many SEG-Y files may take a while.
 8) When finished the new feature class should appear.
 
-### Viewing seismic
+### Viewing seismics
 
-To view the seismic navigation simply add it to the ArcGIS Pro 2D map. To view the seismic amplitudes in the Geocap 2D/3D viewer either select the navigation in the 2D map or drag-and-drop the navigation feature class directly onto the Geocap viewer. Both steps will be described here.
+To view the seismic navigation simply add it to the ArcGIS Pro 2D map as you would any other data in ArcGIS Pro. To view the seismic amplitudes in the Geocap 2D/3D viewer either select the navigation in the 2D map or drag-and-drop the navigation feature class directly onto the Geocap viewer. Both steps will be described here.
 
-To view the seismics from 
+
+To view the seismics from selected navigation:
+1) Add the feature class with the navigation to the 2D map. You can do this by simply drag-and-drop.
+2) Select one or more navigation lines using the built-in selection method in ArcGIS Pro.
+3) Select the **Geocap** toolbar and click **Copy Selection**
+3) If not done already, create a new Geocap viewer by clicking **New Geocap Scene** in the **Geocap** toolbar.
+4) Ensure that the Geocap viewer is active by clicking the **Geocap** tab in the viewer.
+5) Click **Paste** in the Geocap toolbar.
 
 # Creating ArcGIS  Pro scenes
 
