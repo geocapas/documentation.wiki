@@ -133,13 +133,13 @@ To read an AGS file:
 
 The categories in the AGS file that have a meaningful spatial interpretation will be converted to feature classes. Some categories like PROJ, ABBR, and DICT contain metadata and will instead be converted to plain tables.
 
-The most important feature class is the **LCOA** feature class. This feature class contain the locations of the boreholes. AGS files may or may not contain interpretations. 
+The most important feature class is the **LCOA** feature class. This feature class contains the locations of the boreholes. AGS files may or may not contain interpretations. 
 
-As a general rule each spatially meaningful category section in the AGS  file (LOCA etc.) is converted to a point feature class with measure point being a feature, or row, in the feature class. The AGS columns will appear as columns in the feature class. The data in the spatial columns are converted to XYZ  points so that each row is an (X, Y, Z) point with attributes.
+The feature classes are of type (X, Y, Z) point with each measure point being a feature, or row. The AGS columns are mapped to columns in the feature class. 
 
 ### Viewing AGS files
 
-To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. 
+To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. In the Pro 3D scene viewer you may also use the built-in attribute labelling capabilities of ArcGIS Pro to view the log attributes for each measure point.
 
 To view the AGS data in the Geocap 3D viewer follow these steps:
 
