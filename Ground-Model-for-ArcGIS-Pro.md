@@ -203,7 +203,7 @@ For both features and rasters you can right-click on the corresponding TOC item 
 
 This section describes how to create a scene in ArcGIS Pro local scene viewer containing seismics and multiple surfaces.
 
-The initial challenge is that ArcGIS Pro does not support the display of seismic data natively, and also stacking multiple rasters vertically is not currently support in web scenes. 
+The initial challenge is that ArcGIS Pro does not support the display of seismic data natively, and also stacking multiple rasters vertically is not fully supported.
 
 To enable ArcGIS  to display these data types the GM contains tools to convert seismics and rasters to the wavefront .OBJ format. This is a common format supported by many 3D modelling packages including ArcGIS Pro. These OBJ files in turn may be imported using built-in ArcGIS tools to create multipatch data. Multipatch data allows for viewing cross sections and stacked surfaces in a similar manner as with the original data.
 
