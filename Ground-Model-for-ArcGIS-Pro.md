@@ -52,16 +52,16 @@ To verify the install:
 
 # Loading and viewing data
 
-The following section will go through the steps for loading and viewing data supported by the GM Add-in.All methods require a Geocap viewer to be opened:
+The following section will go through the steps for loading and viewing data supported by the GM Add-in. Most methods require a Geocap viewer to be opened:
 
-To create a new Geocap viewer:
+To open a new Geocap viewer:
 1) Open the **Geocap** toolbar.
 2) Click **New Geocap Scene**
 3) The Geocap scene viewer will appear.
 
+You may create any number of Geocap scene viewers.
 
 ## Seismics
-
 
 The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. This tool will create a feature class with each feature corresponding to the survey navigation. Samples, if read, will be created as separate raster files. The feature class will contain a field called `url` that contains the path to these rasters. The default location is within the same geodatabase in which the navigation is created.
 
