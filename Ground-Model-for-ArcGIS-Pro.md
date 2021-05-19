@@ -5,6 +5,7 @@ Ground Model for ArcGIS Pro (GM for short) is an Add-In to Esri's ArcGIS Pro. Th
 
 Some features include:
 
+* An application tailored specifically to the needs of the subsurface domain.
 * Read and visualize seismic SEG-Y files in 2D or 3D.
 * Read and visualize log data like LAS and AGS
 * View data served by Geocap's Seismic Server, including seismics, wells, horizons
