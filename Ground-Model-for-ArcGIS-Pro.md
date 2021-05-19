@@ -49,7 +49,13 @@ To verify the install:
 
 # Loading and viewing data
 
-The following section will go through the steps for loading and viewing data supported by the GM Add-in.
+The following section will go through the steps for loading and viewing data supported by the GM Add-in.All methods require a Geocap viewer to be opened:
+
+To create a new Geocap viewer:
+1) Open the **Geocap** toolbar.
+2) Click **New Geocap Scene**
+3) The Geocap scene viewer will appear.
+
 
 ## Seismics
 
@@ -70,11 +76,6 @@ The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. T
 ### Viewing seismics
 
 Once a SEG-Y file has been read and converted to a feature class the associated amplitudes can be viewed in the Geocap viewer. 
-
-To create a new Geocap viewer:
-1) Open the **Geocap** toolbar.
-2) Click **New Geocap Scene**
-3) The Geocap scene viewer will appear.
 
 We are now ready to view the seismic data in the Geocap window. There are several ways to do  this. We will go through each in turn.
 
