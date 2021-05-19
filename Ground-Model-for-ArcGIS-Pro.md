@@ -181,7 +181,7 @@ If not done so already, create a Geocap scene viewer by clicking **New Geocap Sc
 
 View by drag-and-drop:
 
-1) In the ArcGIS Pro Catalog locate the datasset that you wish to view.
+1) In the ArcGIS Pro Catalog locate the dataset that you wish to view.
 2) Drag-and-drop the data onto the Geocap viewer window.
 3) In the Geocap toolbar click **Contents** to view the Geocap table of contents.
 4) Check the item for the data you just added.  You may wish to right-click and select **Zoom to Data** as well. 
