@@ -107,7 +107,7 @@ To view the seismics from selected navigation:
 2) Select one or more navigation lines using the built-in selection method in ArcGIS Pro.
 3) Select the **Geocap** toolbar and click **Copy Selection**. Make sure the map window is active.
 3) If not done already, create a new Geocap viewer by clicking **New Geocap Scene** in the **Geocap** toolbar.
-4) Ensure that the Geocap viewer is active by clicking the **Geocap** tab in the viewer.
+4) Ensure that the Geocap viewer is active by clicking the **Geocap** tab at the top of the viewing area.
 5) Click **Paste** in the Geocap toolbar.
 6) Open the Geocap **Table of Contents** (TOC) by cliking **Contents** in the Geocap toolbar.
 7) Expand the layer-level node and check the feature item corresponding to the seismic line.
