@@ -23,8 +23,8 @@ Please contact [Geocap](mailto:info@geocap.no) for information on how to get the
 # Installation
 
 The Ground Model product consists of two components:
-*) The ArcGIS Pro Add-In
-*) The toolbox, a collection of GP tools.
+* The ArcGIS Pro Add-In
+* The toolbox, a collection of GP tools.
 
 ## Installing the Add-in
 
