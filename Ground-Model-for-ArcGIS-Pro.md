@@ -201,23 +201,22 @@ This section describes how to create a scene in ArcGIS Pro local scene viewer co
 
 The initial challenge is that ArcGIS Pro does not support the display of seismic data natively, and also stacking multiple rasters vertically is not currently support in web scenes. 
 
-To enable ArcGIS  to display these data types the GM contains tools to convert seismics and rasters to the wavefront .OBJ format. This is a common format supported by many 3D modelling, CADand GIS software, including ArcGIS Pro. These OBJ files in turn may be imported using built-in ArcGIS tools to create multipatch data. Multipatch data allows for viewing cross sections and stacked surfaces in a similar manner as the original data.
+To enable ArcGIS  to display these data types the GM contains tools to convert seismics and rasters to the wavefront .OBJ format. This is a common format supported by many 3D modelling packages including ArcGIS Pro. These OBJ files in turn may be imported using built-in ArcGIS tools to create multipatch data. Multipatch data allows for viewing cross sections and stacked surfaces in a similar manner as with the original data.
 
 The following sections describe how to perform the OBJ export/import sequence.
 
-
 ## Exporting seismics to .OBJ
-1) Import the SEG-Y files using the methods described earlier in this document. This will give you seismics feature classes.
+1) Import the SEG-Y files using the methods described earlier in this document. This will give you seismic feature classes.
 2) In the GM toolbox open the tool **Export Seismic to OBJ**
-3) Enter the required parameters (click  ? for built-in docs) 
+3) Enter the required parameters (click  ? for built-in tool documentation) 
 4) The tool will take selection into account - if you have selected a subset of the seismic features only these will be exported.
-5) Click Run. Execution may take a while, depending on the size of the data.
+5) Click **Run**. Execution may take a while, depending on the size of the data.
 
 ## Exporting rasters to .OBJ
 This is similar to exporting seismics:
 1) In the GM toolbox open the tool **Export Raster to OBJ**
-2) Enter the required parameters (click  ? for built-in docs) 
-3) Click Run. 
+2) Enter the required parameters.
+3) Click **Run**. 
 
 The seismic you want to export has to be imported as feature class using the Geocap Ground Model tool: “SEG-Y Reader” first. The tool used to export the seismic to .obj is called “Export Seismic to OBJ export”. In this tool you can set the seismic feature class you want to export. The tool will take selection into account so if the layer has several lines in one feature class, and you just want to export a particular line, you can select the line you want to export before you execute the tool. Here you also set the output folder where the exported files will be stored. 
 
@@ -229,9 +228,9 @@ Export Raster to .OBJ
 The raster export is similar to the seismic export. Select the raster you want to export, select the output folder. Do not check the “Flip Depth Direction” or “Flip Z and Y axis” if you  want import the files in ArcGis Pro. Click run to start the export. This may take some time if the raster is large. 
 
 ## Import .OBJ files in arcgis PRO
-1) To import the OBJ files into ArcGIS Pro use the built-in [Import 3D Files](https://pro.arcgis.com/en/pro-app/latest/tool-reference/3d-analyst/import-3d-files.htm)
+1) To import the OBJ files into ArcGIS Pro use the built-in tool [Import 3D Files](https://pro.arcgis.com/en/pro-app/latest/tool-reference/3d-analyst/import-3d-files.htm)
 2) Select the .obj files you want to import as well as the output multipatch feature class.
-3) Do not check the “Y Is Up” checkbox, and leave the “Placement Points” empty.
+3) Do not check the **Y Is Up** checkbox, and leave the **Placement Points** empty.
 
 
 
