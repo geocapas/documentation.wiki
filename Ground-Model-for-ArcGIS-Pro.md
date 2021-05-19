@@ -80,7 +80,7 @@ The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. T
 
 Once a SEG-Y file has been read and converted to a feature class the associated amplitudes can be viewed in the Geocap viewer. 
 
-We are now ready to view the seismic data in the Geocap window. There are several ways to do  this. We will go through each in turn.
+For this we need to add the seismic feature class to the GM module. There are several ways to do  this. We will go through each in turn.
 
 View seismic data by **Add Data**:
 1) Click the **Add Data** button in the Geocap toolbar.
