@@ -46,7 +46,9 @@ To verify the install:
 2) Click **New Geocap Scene** to open a new Geocap viewer window.
 3) In the Geocap toolbar click **Add Data** then click **Add data from URL**
 4) In the dialog enter the url https://geocap.geodata.no/arcgis/sharing/servers/4a8bb17c1e9e49918be96061e35c5bf5/rest/services/seismicportal/MapServer/6
-5) The 3D seismic volume should appear in the Geocap viewer
+5) In the Geocap toolbar click the **Contents** button to view the table of contents.
+6) Expand the toplevel layer item and check all items
+5) The 3D seismic volume should appear in the Geocap viewer. 
 
 # Loading and viewing data
 
