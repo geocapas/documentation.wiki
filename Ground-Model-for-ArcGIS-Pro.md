@@ -156,7 +156,7 @@ You can also view the individual log curves in the dedicated log curve viewer:
 3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
 
 ## LAS Files
-The GM Add-in supports reading and viewing log files in that LAS format (LOG ASCII Standard). 
+The GM Add-in supports reading and viewing log files in that LAS format (Log ASCII Standard). 
 
 ### Reading LAS files
 
