@@ -146,7 +146,7 @@ To view the AGS data in the Geocap 3D viewer follow these steps:
 1) In the ArcGIS Pro Catalog, locate the  **LOCA** feature class in the AGS. This is the feature class that ends with the word **LOCA** 
 2) Drag-and-drop the **LOCA** feature class onto the Geocap viewer
 3) Open the Geocap **Table-of-contents** by clicking the **Contents** button in the Geocap toolbar.
-4) Expand the borehole items and check the survey type of interest (CPT, HDPH, etc.). Make sure parent items are checked too. The log data should appear in the Geocap viewer. You may right-click any item and click **Zoom To** to position the element in the viewer
+4) Expand the borehole items and check the survey type of interest (CPT, HDPH, etc.). Make sure the parent items are checked too. The log data should appear in the Geocap viewer. You may right-click any item and click **Zoom To** to position the element in the viewer
 5) Right-click the item representing the log data, like CPT. Click **Settings**. The settings menu will appear.
 6) In the settings menu click the **Symbology Size Attribute** to select which log class to view.
 
