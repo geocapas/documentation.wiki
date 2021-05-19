@@ -117,7 +117,8 @@ To view the seismics from selected navigation:
 The seismics can be viewed in 2D or 3D. To view the seismics in 2D:
 1) Follow any of the procedures above to bring the seismics into the TOC.
 2) Right-click on the TOC item corresponding to the seismic line that you wish to view.
-3) Click **View in 2D**.
+3) Click **View in 2D**. The seismic line will appear in cross view.
+4) In the Geocap toolbar click the **2D** or **3D** buttons to alernate view.
 
 ## AGS Files
 
