@@ -111,6 +111,11 @@ To view the seismics from selected navigation:
 8) The seismic line should appear  in the Geocap viewer
 9) Right-click the TOC item for the seismic line to access more settings.
 
+The seismics can be viewed in 2D or 3D. To view the seismics in 2D:
+1) Follow any of the procedures above to bring the seismics into the TOC.
+2) Right-click on the TOC item corresponding to the seismic line that you wish to view.
+3) Click **View in 2D**.
+
 ## AGS Files
 
 AGS is a logfile standard maintained by the [AGS](https://www.ags.org.uk/). The GM Add-in supports reading and visualizing AGS files. The AGS format is tabular in nature and lends itself easily to transformation into ArcGIS tables and feature classes.
@@ -126,15 +131,14 @@ The categories in the AGS file that have a meaningful spatial interpretation wil
 
 The most important feature class is the **LCOA** feature class. This feature class contain the locations of the boreholes. AGS files may or may not contain interpretations. 
 
-As a general rule each spatially meaningful category section in the AGS  file (LOCA etc.) is converted to a feature class with measure point being a feature, or row, in the feature class. The columns as are as is. The data in the spatial columns are converted to XYZ  points so that each row is an (X, Y, Z) point with attributes.
+As a general rule each spatially meaningful category section in the AGS  file (LOCA etc.) is converted to a point feature class with measure point being a feature, or row, in the feature class. The AGS columns will appear as columns in the feature class. The data in the spatial columns are converted to XYZ  points so that each row is an (X, Y, Z) point with attributes.
 
 ### Viewing AGS files
 
-The feature classes created by the AGS reader can be viewed in the native 2D map or 3D scene viewer in ArcGIS Pro as well as in the Geocap viewers.
-
 To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. 
 
-To view the AGS data in the Geocap 3D viewer:
+To view the AGS data in the Geocap 3D viewer follow these steps:
+
 1) In the ArcGIS Pro Catalog, locate the  **LOCA** feature class in the AGS. This is the feature class that ends with the word **LOCA** 
 2) Drag-and-drop the **LOCA** feature class onto the Geocap viewer
 3) Open the Geocap **Table-of-contents** by clicking the **Contents** button in the Geocap toolbar.
@@ -143,7 +147,7 @@ To view the AGS data in the Geocap 3D viewer:
 6) In the settings menu click the **Symbology Size Attribute** to select which log class to view.
 
 You can also view the individual log curves in the dedicated log curve viewer:
-1) Follow the steps above to drag-and-drop the log data into the viewer
+1) Follow the steps above to drag-and-drop the log data into the viewer and bring the logs into the TOC.
 2) In the TOC locate the borehole of interest.
 3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
 
