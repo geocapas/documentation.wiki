@@ -151,6 +151,46 @@ You can also view the individual log curves in the dedicated log curve viewer:
 2) In the TOC locate the borehole of interest.
 3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
 
+## LAS Files
+The GM Add-in supports reading and viewing log files in that LAS format (LOG ASCII Standard). 
+
+### Reading LAS files
+
+To read LAS files:
+1) Open the GM toolbox and double-click the tool **LAS Log Reader**.
+2) Select the LAS file to read and the location of the borehole. Tip : The LAS header will sometimes provide information on this.
+3) Select the target geodatabase.
+4) Click Run
+
+The tool will create a (X, Y, Z) point feature class with the log measurements as well as a table with the metadata corresponding to the header section in the LAS file.
+
+### Viewing LAS files
+
+The LAS feature class can be viewed either in the ArcGIS Pro 2D window or 3D scene viewer. To view the LAS data in the Geocap viewer use the methods described in the **Features** section below.
+
+
+## Features
+
+The Geocap viewer supports the viewing of conventional ArcGIS feaure classes. If not done so already, create a Geocap scene viewer by clicking **New Geocap Scene** in the Geocap toolbar.
+
+View by drag-and-drop:
+
+1) In the ArcGIS Pro Catalog locate the feature class that you wish to view
+2) Drag-and-drop the feature class onto the Geocap viewer window.
+3) In the Geocap toolbar click **Contents** to view the Geocap table of contents.
+4) Check the feature item for the data you just added.  You may wish to right-click and select **Zoom to Data** as well. 
+5) The data should appear in the window.
+
+To view by browsing from Catalog:
+1) In the **Geocap** toolbar click the **Add Data** button.
+2) In the  browser dialog, select the **Feature Classes** in the lower-right filter.
+3) Locate the feature class that you wish to view and click **OK**.
+4) In the Geocap toolbar click **Contents** to open the table of contents.
+5) In the TOC, check the item for the data you just added. 
+6) The data will appear in the viewer. You may wish to right-click the TOC item and click **Zoom To**.
+
+## Rasters
+
 
 
 
