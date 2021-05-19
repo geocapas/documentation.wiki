@@ -169,41 +169,57 @@ The tool will create a (X, Y, Z) point feature class with the log measurements a
 The LAS feature class can be viewed either in the ArcGIS Pro 2D window or 3D scene viewer. To view the LAS data in the Geocap viewer use the methods described in the **Features** section below.
 
 
-## Features
+## Features and rasters
 
-The Geocap viewer supports the viewing of conventional ArcGIS feaure classes. If not done so already, create a Geocap scene viewer by clicking **New Geocap Scene** in the Geocap toolbar.
+The Geocap viewer supports the viewing of built-in ArcGIS datatypes like features and rasters. 
+
+If not done so already, create a Geocap scene viewer by clicking **New Geocap Scene** in the Geocap toolbar.
 
 View by drag-and-drop:
 
-1) In the ArcGIS Pro Catalog locate the feature class that you wish to view
-2) Drag-and-drop the feature class onto the Geocap viewer window.
+1) In the ArcGIS Pro Catalog locate the datasset that you wish to view.
+2) Drag-and-drop the data onto the Geocap viewer window.
 3) In the Geocap toolbar click **Contents** to view the Geocap table of contents.
-4) Check the feature item for the data you just added.  You may wish to right-click and select **Zoom to Data** as well. 
+4) Check the item for the data you just added.  You may wish to right-click and select **Zoom to Data** as well. 
 5) The data should appear in the window.
 
 To view by browsing from Catalog:
 1) In the **Geocap** toolbar click the **Add Data** button.
-2) In the  browser dialog, select the **Feature Classes** in the lower-right filter.
-3) Locate the feature class that you wish to view and click **OK**.
+2) In the  browser dialog, select the correct filter in the lower-right filter. For rasters you should select **Rasters**.
+3) Locate the data that you wish to view and click **OK**.
 4) In the Geocap toolbar click **Contents** to open the table of contents.
 5) In the TOC, check the item for the data you just added. 
 6) The data will appear in the viewer. You may wish to right-click the TOC item and click **Zoom To**.
 
-## Rasters
+### Viewing features and rasters
 
-
-
+For both features and rasters you can right-click on the corresponding TOC item and click **Settings**. This will provide you with further viewing options.
 
 # Creating ArcGIS Pro scenes
 
-This section describes how to create a native 3D scene in ArcGis PRO containing seismics and multiple surfaces.
+This section describes how to create a scene in ArcGIS Pro local scene viewer containing seismics and multiple surfaces.
 
-Arcgis Pro has some limitations when it comes to exploring common ground model data in a 3D scene. Seismic data is not natively supported and it is also difficult to display vertically stacked rasters in a 3D scene. The Ground Model Add-In contains tools that will convert these data to 3D objects which can be displayed in a 3D Scene in ArcGis Pro or on the web.
+The initial challenge is that ArcGIS Pro does not support the display of seismic data natively, and also stacking multiple rasters vertically is not currently support in web scenes. 
 
-In order to convert Seismic and layer model rasters to 3D objects, we have made tools that export seismic and rasters to wavefront .OBJ format. This is a common format supported by many 3D modelling, cad and GIS software, including ArcGis Pro. 
+To enable ArcGIS  to display these data types the GM contains tools to convert seismics and rasters to the wavefront .OBJ format. This is a common format supported by many 3D modelling, CADand GIS software, including ArcGIS Pro. These OBJ files in turn may be imported using built-in ArcGIS tools to create multipatch data. Multipatch data allows for viewing cross sections and stacked surfaces in a similar manner as the original data.
 
-Export Seismic to .OBJ
-The seismic you want to export has to be imported as feature class using the Geocap Ground Model tool: “SEG-Y Reader” first. The tool used to export the seismic to .obj is called “Seismic to OBJ export”. In this tool you can set the seismic feature class you want to export. The tool will take selection into account so if the layer has several lines in one feature class, and you just want to export a particular line, you can select the line you want to export before you execute the tool. Here you also set the output folder where the exported files will be stored. 
+The following sections describe how to perform the OBJ export/import sequence.
+
+
+## Exporting seismics to .OBJ
+1) Import the SEG-Y files using the methods described earlier in this document. This will give you seismics feature classes.
+2) In the GM toolbox open the tool **Export Seismic to OBJ**
+3) Enter the required parameters (click  ? for built-in docs) 
+4) The tool will take selection into account - if you have selected a subset of the seismic features only these will be exported.
+5) Click Run. Execution may take a while, depending on the size of the data.
+
+## Exporting rasters to .OBJ
+This is similar to exporting seismics:
+1) In the GM toolbox open the tool **Export Raster to OBJ**
+2) Enter the required parameters (click  ? for built-in docs) 
+3) Click Run. 
+
+The seismic you want to export has to be imported as feature class using the Geocap Ground Model tool: “SEG-Y Reader” first. The tool used to export the seismic to .obj is called “Export Seismic to OBJ export”. In this tool you can set the seismic feature class you want to export. The tool will take selection into account so if the layer has several lines in one feature class, and you just want to export a particular line, you can select the line you want to export before you execute the tool. Here you also set the output folder where the exported files will be stored. 
 
 If you later want to import these files in arcgis PRO you should not check the options “Flip Depth Direction” or “Flip Z and Y axis”. These options are available for you if you want to import the .obj files in other software that use a different coordinate system. 
 
@@ -212,12 +228,11 @@ Click “run” to start the export. This may take some time if the seismic line
 Export Raster to .OBJ
 The raster export is similar to the seismic export. Select the raster you want to export, select the output folder. Do not check the “Flip Depth Direction” or “Flip Z and Y axis” if you  want import the files in ArcGis Pro. Click run to start the export. This may take some time if the raster is large. 
 
-Import .OBJ files in arcgis PRO
-Use the ArcGIS PRO tool “Import 3D Files” to import the .OBJ files.  This tool will store the .obj files as multipatch. In order to support textures, the multipatch feature class has to be stored in a File Geodatabase. Multipatch in a shape file do not support textures and will not be capable to store .obj file properly. 
+## Import .OBJ files in arcgis PRO
+1) To import the OBJ files into ArcGIS Pro use the built-in [Import 3D Files](https://pro.arcgis.com/en/pro-app/latest/tool-reference/3d-analyst/import-3d-files.htm)
+2) Select the .obj files you want to import as well as the output multipatch feature class.
+3) Do not check the “Y Is Up” checkbox, and leave the “Placement Points” empty.
 
-Select the .obj files you want to import. Select the output multipatch feature class. Set the coordinate system. 
-Do not check the “Y Is Up” checkbox, and leave the “Placement Points” empty.
-This tool is documented here: https://pro.arcgis.com/en/pro-app/latest/tool-reference/3d-analyst/import-3d-files.htm
 
 
 
