@@ -142,7 +142,7 @@ The feature classes are of type (X, Y, Z) point with each measure point being a 
 To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. In the Pro 3D scene viewer you may also use the built-in attribute labelling capabilities of ArcGIS Pro to view the log attributes for each measure point.
 
 
-[[/images/scene_well.png|AGS log in ArcGIS Pro 3D scene]]
+[[/images/scene_well.png|AGS logs in ArcGIS Pro 3D scene]]
 
 To view the AGS data in the Geocap 3D viewer follow these steps:
 
@@ -152,6 +152,8 @@ To view the AGS data in the Geocap 3D viewer follow these steps:
 4) Expand the borehole items and check the survey type of interest (CPT, HDPH, etc.). Make sure the parent items are checked too. The log data should appear in the Geocap viewer. You may right-click any item and click **Zoom To** to position the element in the viewer
 5) Right-click the item representing the log data, like CPT. Click **Settings**. The settings menu will appear.
 6) In the settings menu click the **Symbology Size Attribute** to select which log class to view.
+
+[[/images/geocap_scene_well.png|AGS logs in the Geocap scene viewer]]
 
 You can also view the individual log curves in the dedicated log curve viewer:
 1) Follow the steps above to drag-and-drop the log data into the viewer and bring the logs into the TOC.
