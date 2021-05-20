@@ -141,6 +141,9 @@ The feature classes are of type (X, Y, Z) point with each measure point being a 
 
 To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just drag and drop the tables onto the target viewer window. In the Pro 3D scene viewer you may also use the built-in attribute labelling capabilities of ArcGIS Pro to view the log attributes for each measure point.
 
+
+[[/images/scene_well.png|AGS log in ArcGIS Pro 3D scene]]
+
 To view the AGS data in the Geocap 3D viewer follow these steps:
 
 1) In the ArcGIS Pro Catalog, locate the  **LOCA** feature class in the AGS. This is the feature class that ends with the word **LOCA** 
