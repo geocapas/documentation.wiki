@@ -80,7 +80,22 @@ The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. T
 
 Once a SEG-Y file has been read and converted to a feature class the associated amplitudes can be viewed in the Geocap viewer. 
 
-For this we need to add the seismic feature class to the GM module. There are several ways to do  this. We will go through each in turn.
+
+To view the seismics from the map:
+1) Add the feature class with the navigation to the 2D map. You can do this by simply drag-and-drop from the Catalog.
+2) Create a Geocap viewer if none already exists.
+3) In the Geocap toolbar click the **View Data** button.
+4) Click the seismic navigation line in the map. The data will appear after a few seconds.
+5) In the Geocap toolbar click the **Contents** button to open the Geocap TOC. Check or uncheck the seismic items
+6) Right-click the seismic TOC items to view more settings
+
+View seismic data by drag and drop:
+1) Create a new Geocap viewer window or select an existing one.
+2) In the ArcGIS Pro Catalog or Map table-of-contents, navigate to the seismic feature class
+3) Drag and drop the seismic feature class onto the Geocap viewer.
+4) Open the Geocap **Table of Contents** (TOC) by cliking **Contents** in the Geocap toolbar.
+5) In the Geocap toolbar click the **Contents** button to open the Geocap TOC. Check or uncheck the seismic items
+6) Right-click the seismic TOC items to view more settings
 
 View seismic data by **Add Data**:
 1) Click the **Add Data** button in the Geocap toolbar.
@@ -90,23 +105,7 @@ View seismic data by **Add Data**:
 5) The seismic line should appear  in the Geocap viewer. You may need to right-click the seismic item and click **Zoom**.
 6) Right-click the TOC item for the seismic line to access more settings.
 
-View seismic data by drag and drop:
-1) Create a new Geocap viewer window or select an existing one.
-2) In the ArcGIS Pro Catalog or Map table-of-contents, navigate to the seismic feature class
-3) Drag and drop the seismic feature class onto the Geocap viewer.
-4) Open the Geocap **Table of Contents** (TOC) by cliking **Contents** in the Geocap toolbar.
-5) Expand the layer-level node and check the feature item corresponding to the seismic line.
-6) The seismic line should appear  in the Geocap viewer. You may need to right-click the seismic item and click **Zoom**.
-7) Right-click the TOC item for the seismic line to access more settings.
 
-
-
-To view the seismics from selected navigation:
-1) Create a Geocap viewer if none already exists.
-2) Add the feature class with the navigation to the 2D map. You can do this by simply drag-and-drop from the Catalog.
-3) In the Geocap toolbar click the **View Data** button.
-4) Click the seismic navigation line in the map. The data will appear after a few second.
-5) In the Geocap toolbar click the **Contents** button to open the Geocap TOC. 
 
 The seismics can be viewed in 2D or 3D. To view the seismics in 2D:
 1) Follow any of the procedures above to bring the seismics into the TOC.
