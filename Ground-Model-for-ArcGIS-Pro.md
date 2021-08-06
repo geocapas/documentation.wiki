@@ -239,6 +239,7 @@ The raster export is similar to the seismic export. Select the raster you want t
 
 
 * Version 0.5.4, released 06-AUG-2021
+  * This release has been tested on ArcGIS Pro version 2.8.0, 2.8.1, and 2.8.2
   * This is a bugfix release. Changes were made to the Add-in only, the toolbox is unchanged from the previous version.
   * Support for multiple instances of Pro
   * Support for reading projects created with earlier versions of the add-in and that had an open Geocap viewer. Version 0.5.3 introduced a 1:1 connectivity between maps and Geocap viewers but would fail to initialize properly when reading a old-style Geocap viewer not connected to a map.
