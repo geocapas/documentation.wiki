@@ -234,6 +234,13 @@ The raster export is similar to the seismic export. Select the raster you want t
 2) Select the .obj files you want to import as well as the output multipatch feature class.
 3) Do not check the **Y Is Up** checkbox, and leave the **Placement Points** empty.
 
+# Release notes
+
+This is a bugfix release. Changes were made to the Add-in only, the toolbox is unchanged from the previous version.
+
+* Version 0.5.4, released 06-AUG-2021
+  * Support for multiple instances of Pro
+  * Support for reading projects created with earlier versions of the add-in and that had an open Geocap viewer. Version 0.5.3 introduced a 1:1 connectivity between maps and Geocap viewers but would fail to initialize properly when reading a old-style Geocap viewer not connected to a map.
 
 
 
