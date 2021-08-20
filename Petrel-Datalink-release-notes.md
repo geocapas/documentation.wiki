@@ -1,2 +1,2 @@
-This are the release notes for the Petrel Datalink.
+These are the release notes for the Petrel Datalink.
 
