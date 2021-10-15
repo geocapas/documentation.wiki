@@ -246,7 +246,7 @@ The raster export is similar to the seismic export. Select the raster you want t
      * Only 2D seismic lines are supported as basis for cross-section viewing and clipping. Future versions will support any line-line geometry.
      * When performing buffer-clipping only geometry of type points inside the buffer will be projected onto the seismic cross section. Future versions will project any geometry type inside the buffer.
      * Selecting an object for display in the map may require two clicks. Wait for the object to be highlighted.
-     * Color legend is not supported in the 2D display, although it does appear in the right-click menu for toc items.
+     * Color legends are not supported in the 2D display, although it does appear in the right-click menu for toc items.
 
 
 * Version 0.5.4, released 06-AUG-2021
