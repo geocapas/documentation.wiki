@@ -63,10 +63,9 @@ To open a new Geocap viewer:
 3) In the Cross Section group click the **New 2D Viewer** button
 4) or
 5) In the Scene group click the **New 3D Viewer** button
-6) The Geocap viewer will appear.
-7) The viewer tabs will be named after the map to which they belong.
+6) The Geocap viewer will appear. The viewer tabs will be named after the map to which they belong.
 
-A map may have at most one 2D and one 3D viewer. You may create any number of maps in Pro, each of which can have a pair of 2D/3D windows attached.
+A map may have at most one 2D and one 3D viewer. You may create any number of maps in Pro, each of which can have a pair of 2D/3D windows attached. Closing the map will close the associated viewers.
 
 
 ## Seismics
@@ -250,6 +249,7 @@ The raster export is similar to the seismic export. Select the raster you want t
   * 2D and 3D window are now separate and are attached to a shared map. Closing the map will close the 2D/3D windows.
   * The 2D and 3D windows have separate groups in the toolbar and separate TOCs.
   * Buffer clipping is now supported, ie create a buffer around an object and keep only objects inside
+  * Drag-and-drop from the Pro TOC onto the Ground Model viewers are now supported, in addiction to DnD from Catalog.
   * The previous selection method of selecting objects in the map for 2D/3D display has been replaced by a simple single-click on the object of interest using the **Select** buttons in the toolbar. The object will automatically appear in the Geocap window.
   * Known limitations or issues:
      * Only 2D seismic lines are supported as basis for cross-section viewing and clipping. Future versions will support any line-line geometry.
