@@ -1,4 +1,4 @@
-This is the user guide for the [Geocap](https://www.geocap.no) Ground Model Add-In for ArcGIS Pro.
+This is the user guide for the [Geocap](https://www.geocap.no) Ground Model Add-In for ArcGIS Pro version 0.5.8 or later.
 
 # About Ground Model for ArcGIS Pro
 Ground Model for ArcGIS Pro (GM for short) is an Add-In to Esri's ArcGIS Pro. The Add-In and the associated toolbox comes with support for reading, modelling and visualizing data that is used in the geophysical and geotechnical domain.
