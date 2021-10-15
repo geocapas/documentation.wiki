@@ -22,6 +22,8 @@ Please contact [Geocap](mailto:info@geocap.no) for information on how to get the
 
 # Installation
 
+**Note to users of the GM previous to version 0.5.8 : Please close existing Geocap windows in the project and then save the project before proceeding.**
+
 The Ground Model product consists of two components:
 * The ArcGIS Pro Add-In
 * The toolbox - a collection of GP tools.
