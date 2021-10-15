@@ -202,6 +202,16 @@ For both features and rasters you can right-click on the corresponding TOC item 
 
 If you already have a seismic 2D line in the 2D window you can add an elevation raster to view the clipping area between the surface and the seismics. To do this simply drag-and-drop the raster onto the 2D view in a similar way as described for the 3D window above. Make sure that the raster is checked in the Geocap TOC. The clipping operation may take a few seconds, but will be marked as a green line along the seismic line when finished.
 
+# Perform buffer clipping
+
+Buffer based clipping is an operation that uses a buffer to clip elements in a map to retain only the parts inside the buffer. The Geocap Ground Model module supports buffer clipping based on a buffer around a seismic 2D line. The seismic line along with the clipped data can be viewed in the 2D viewer, where the data inside the buffer will be projected onto the seismic line. 
+
+To perform buffer clipping:
+1) Display a seismic 2D line as described above.
+2) In the Cross Section group in the toolbar enter the buffer distance and click the **Buffer** button. A buffer will be drawn around the select seismic line. You may redraw the buffer for adjustments.
+3) To perform the clipping click the **Clip** button. Any elements of geometric type point inside the buffer will be displayed in the viewer and projected onto the seismic  2D line.
+4) Selecting a new seismic line will erase the contents of the viewer.
+
 # Creating ArcGIS Pro scenes
 
 This section describes how to create a scene in ArcGIS Pro local scene viewer containing seismics and multiple surfaces.
