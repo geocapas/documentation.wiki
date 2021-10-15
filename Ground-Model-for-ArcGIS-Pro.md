@@ -236,6 +236,17 @@ The raster export is similar to the seismic export. Select the raster you want t
 
 # Release notes
 
+* Version 0.5.8, released 15-OCT-2021
+  * This release has been tested on ArcGIS Pro versions 2.8.1, 2.8.2 and 2.8.3
+  * 2D and 3D window are now separate and are attached to a shared map. Closing the map will close the 2D/3D windows.
+  * The 2D and 3D windows have separate groups in the toolbar and separate TOCs.
+  * Buffer clipping is now supported, ie create a buffer around an object and keep only objects inside
+  * The previous selection method of selecting objects in the map for 2D/3D display has been replaced by a simple single-click on the object of interest using the **Select** buttons in the toolbar. The object will automatically appear in the Geocap window.
+  * Known limitations or issues:
+     * Only 2D seismic lines are supported as basis for cross-section viewing and clipping. Future versions will support any line-line geometry.
+     * When performing buffer-clipping only geometry of type points inside the buffer will be projected onto the seismic cross section. Future versions will project any geometry type inside the buffer.
+     * Selecting an object for display in the map may require two clicks. Wait for the object to be highlighted.
+     * Color legend is not supported in the 2D display, although it does appear in the right-click menu for toc items.
 
 
 * Version 0.5.4, released 06-AUG-2021
