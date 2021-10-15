@@ -54,14 +54,20 @@ To verify the install:
 
 # Loading and viewing data
 
-The following section will go through the steps for loading and viewing data supported by the GM Add-in. Most methods require a Geocap viewer to be opened:
+The following section will go through the steps for loading and viewing data supported by the GM Add-in. Most methods require a Geocap 2D or 3D viewer to be opened:
 
 To open a new Geocap viewer:
-1) Open the **Geocap** toolbar.
-2) Click **New Geocap Scene**
-3) The Geocap scene viewer will appear.
 
-You may create any number of Geocap scene viewers.
+1) Open the **Ground Model** toolbar.
+2) Open and activate (select) a map. The Geocap viewers will be attached to this map.
+3) In the Cross Section group click the **New 2D Viewer** button
+4) or
+5) In the Scene group click the **New 3D Viewer** button
+6) The Geocap viewer will appear.
+7) The viewer tabs will be named after the map to which they belong.
+
+A map may have at most one 2D and one 3D viewer. You may create any number of maps in Pro, each of which can have a pair of 2D/3D windows attached.
+
 
 ## Seismics
 
@@ -240,6 +246,7 @@ The raster export is similar to the seismic export. Select the raster you want t
 
 * Version 0.5.8, released 15-OCT-2021
   * This release has been tested on ArcGIS Pro versions 2.8.1, 2.8.2 and 2.8.3
+  * The main toolbar tab has been renamed from Geocap to Ground Model.
   * 2D and 3D window are now separate and are attached to a shared map. Closing the map will close the 2D/3D windows.
   * The 2D and 3D windows have separate groups in the toolbar and separate TOCs.
   * Buffer clipping is now supported, ie create a buffer around an object and keep only objects inside
