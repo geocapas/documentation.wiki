@@ -91,8 +91,8 @@ Once a SEG-Y file has been read and converted to a feature class the associated 
 To view the seismics from the map:
 1) Add the feature class with the navigation to the 2D map. You can do this by simply drag-and-drop from the Catalog.
 2) Create a Geocap viewer if none already exists.
-3) In the Geocap toolbar click the **View Data** button.
-4) Click the seismic navigation line in the map. The data will appear after a few seconds.
+3) In the Geocap toolbar click the **Select** button in either the Scene or Cross section group, depending on viewer type.
+4) Click the seismic navigation line in the map. The select line should highlight. The data will appear after a few seconds.
 5) In the Geocap toolbar click the **Contents** button to open the Geocap TOC. Check or uncheck the seismic items
 6) Right-click the seismic TOC items to view more settings
 
@@ -112,13 +112,6 @@ View seismic data by **Add Data**:
 5) The seismic line should appear  in the Geocap viewer. You may need to right-click the seismic item and click **Zoom**.
 6) Right-click the TOC item for the seismic line to access more settings.
 
-
-
-The seismics can be viewed in 2D or 3D. To view the seismics in 2D:
-1) Follow any of the procedures above to bring the seismics into the TOC.
-2) Right-click on the TOC item corresponding to the seismic line that you wish to view.
-3) Click **View in 2D**. The seismic line will appear in cross view.
-4) In the Geocap toolbar click the **2D** or **3D** buttons to alernate view.
 
 ## AGS Files
 
@@ -159,6 +152,7 @@ You can also view the individual log curves in the dedicated log curve viewer:
 1) Follow the steps above to drag-and-drop the log data into the viewer and bring the logs into the TOC.
 2) In the TOC locate the borehole of interest.
 3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
+4) To return to the scene view click the **3D** button in the toolbar.
 
 ## LAS Files
 The GM Add-in supports reading and viewing log files in that LAS format (Log ASCII Standard). 
@@ -182,11 +176,11 @@ The LAS feature class can be viewed either in the ArcGIS Pro 2D window or 3D sce
 
 The Geocap viewer supports the viewing of built-in ArcGIS datatypes like features and rasters. 
 
-If not done so already, create a Geocap scene viewer by clicking **New Geocap Scene** in the Geocap toolbar.
+If not done so already, create a Geocap 3D viewer by clicking **New 3D Viewer** in the Geocap toolbar.
 
 View by drag-and-drop:
 
-1) In the ArcGIS Pro Catalog locate the dataset that you wish to view.
+1) In the ArcGIS Pro Catalog or Table of Contents locate the dataset that you wish to view.
 2) Drag-and-drop the data onto the Geocap viewer window.
 3) In the Geocap toolbar click **Contents** to view the Geocap table of contents.
 4) Check the item for the data you just added.  You may wish to right-click and select **Zoom to Data** as well. 
@@ -203,6 +197,10 @@ To view by browsing from Catalog:
 ### Viewing features and rasters
 
 For both features and rasters you can right-click on the corresponding TOC item and click **Settings**. This will provide you with further viewing options.
+
+### Viewing rasters in the 2D window
+
+If you already have a seismic 2D line in the 2D window you can add an elevation raster to view the clipping area between the surface and the seismics. To do this simply drag-and-drop the raster onto the 2D view in a similar way as described for the 3D window above. Make sure that the raster is checked in the Geocap TOC. The clipping operation may take a few seconds, but will be marked as a green line along the seismic line when finished.
 
 # Creating ArcGIS Pro scenes
 
