@@ -184,8 +184,8 @@ To view the AGS data in the Geocap 3D viewer follow these steps:
 You can also view the individual log curves in the dedicated log curve viewer:
 1) Follow the steps above to drag-and-drop the log data into the viewer and bring the logs into the TOC.
 2) In the TOC locate the borehole of interest.
-3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
-4) To return to the scene view click the **3D** button in the toolbar.
+3) Right-click the borehole item and click **View Logs**. The log curve viewer will appear. 
+
 
 ![ags_hkn_logs](https://user-images.githubusercontent.com/74328188/155153421-2c598985-389b-4ad8-b1c8-71e22c7b1cef.png)
 ### Z-referencing the AGS files
