@@ -187,6 +187,19 @@ You can also view the individual log curves in the dedicated log curve viewer:
 3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
 4) To return to the scene view click the **3D** button in the toolbar.
 
+### Z-referencing the AGS files
+
+AGS is mostly zero-referenced with repect to the top of the borehole. This applies to both the DEPTH measurements in the file and the Z coordinate that the import tool creates during import. This Z value is generally not the correct elevation with respect to the datum of the coordinate system. This means that if you attempt to display the log curves along with other data (that has correct, global Z coordinates) the zero-referenced Z values of the AGS measurements will be wrong. It is therefore important that this is adjusted before attempting to align the AGS logs with other, global datasets. 
+
+Performing a Z-adjument applies to the Z coordinate of the geometry in the feature classes, not the DEPTH measurement values in the AGS tables. These will still be referenced relative to the borehole.
+
+Correcting the Z coordinates of the geometry to a global datum is simply a matter of shifting the elevation up or down. Geocap and ArcGIS has the vertical Z axis with positive direction upwards. 
+
+There are several ways to adjust the Z coordinate:
+1) The AGS reader will honor the **GL** (ground level) column in the LOCA table. If this is set correctly chances are that no further action needs to take place. To confirm this you should view the AGS logs along with other datasets with known elevation in order to perform a comparison.
+2) Use ArcPy to traverse the feature classes and adjust the Z values. This requires knowledge of ArcPy and you also have to know the Z - shift to apply.
+3) Use the tool **Adjust AGS depth**. This is included in the Ground Model toolbox and lets you adjust the Z value relative to a surface that represents the elevation of the borehole. This will typically be an elevation model like the surface of the earth. Again, confirm your adjustment by display both the surface and the AGS logs in 3D and visually confirm that they are aligned.
+
 ## LAS Files
 The GM Add-in supports reading and viewing log files in that LAS format (Log ASCII Standard). 
 
