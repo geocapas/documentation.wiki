@@ -191,15 +191,15 @@ You can also view the individual log curves in the dedicated log curve viewer:
 ### Z-referencing the AGS files
 
 
-AGS is mostly zero-referenced with repect to the top of the borehole. This applies to both the DEPTH measurements in the file and the Z coordinate that the import tool creates during import. This Z value is generally not the correct elevation with respect to the datum of the coordinate system. This means that if you attempt to display the log curves along with other data (that has correct, global Z coordinates) the zero-referenced Z values of the AGS measurements will be wrong. It is therefore important that this is adjusted before attempting to align the AGS logs with other, global datasets. 
+AGS files are usually zero-referenced with respect to the top of the borehole. During import the Z coordinate of the geometry will inherit this depth. This Z value is generally not the correct elevation with respect to the datum of the global coordinate system usually assigned to your other datasets. This means that if you attempt to display the log curves along with other data the zero-referenced Z values of the AGS measurements will be wrong. It is therefore important that this is adjusted before attempting to align the AGS logs with other, global datasets. 
 
-Performing a Z-adjument applies to the Z coordinate of the geometry in the feature classes, not the DEPTH measurement values in the AGS tables. These will still be referenced relative to the borehole.
+Performing a Z-adjument applies to the Z coordinate of the geometry in the feature classes, not the DEPTH measurement values in the AGS tables. The DEPTH should not be changed and will still be referenced relative to the borehole.
 
 Correcting the Z coordinates of the geometry to a global datum is simply a matter of shifting the elevation up or down. Geocap and ArcGIS has the vertical Z axis with positive direction upwards. 
 
 There are several ways to adjust the Z coordinate:
 1) The AGS reader will honor the **GL** (ground level) column in the LOCA table. If this is set correctly chances are that no further action needs to take place. To confirm this you should view the AGS logs along with other datasets with known elevation in order to perform a comparison.
-2) Use ArcPy to traverse the feature classes and adjust the Z values. This requires knowledge of ArcPy and you also have to know the Z - shift to apply.
+2) Use ArcPy to traverse the feature classes and adjust the Z values. This requires knowledge of ArcPy and you also have to know the Z-shift to apply.
 3) Use the tool **Adjust AGS depth**. This is included in the Ground Model toolbox and lets you adjust the Z value relative to a surface that represents the elevation of the borehole. This will typically be an elevation model like the surface of the earth. Again, confirm your adjustment by display both the surface and the AGS logs in 3D and visually confirm that they are aligned.
 
 ## LAS Files
@@ -224,7 +224,7 @@ The LAS feature class can be viewed either in the ArcGIS Pro 2D window or 3D sce
 
 The Geocap viewer supports the viewing of built-in ArcGIS datatypes like features and rasters. 
 
-If not done so already, create a Geocap 3D viewer by clicking **New 3D Viewer** in the Geocap toolbar.
+If not done so already, create a Geocap viewer by clicking **New Viewer** in the Geocap toolbar.
 
 View by drag-and-drop:
 
@@ -242,13 +242,10 @@ To view by browsing from Catalog:
 5) In the TOC, check the item for the data you just added. 
 6) The data will appear in the viewer. You may wish to right-click the TOC item and click **Zoom To**.
 
-### Viewing features and rasters
+### Options for viewing features and rasters
 
 For both features and rasters you can right-click on the corresponding TOC item and click **Settings**. This will provide you with further viewing options.
 
-### Viewing rasters in the 2D window
-
-If you already have a seismic 2D line in the 2D window you can add an elevation raster to view the clipping area between the surface and the seismics. To do this simply drag-and-drop the raster onto the 2D view in a similar way as described for the 3D window above. Make sure that the raster is checked in the Geocap TOC. The clipping operation may take a few seconds, but will be marked as a green line along the seismic line when finished.
 
 # Perform buffer clipping
 
