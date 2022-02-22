@@ -74,9 +74,16 @@ The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. T
 
 ### Scanning seismics
 
-Before performing a full import it can be a good idea to scan the seismic SEG-Y file to learn its properties. Some of these properties will be transferred to the SEG-Y import tool. In particular you should make a note of where certain byte positions in the file are, such as for the navigation coordinates. This may vary from one SEG-Y file to another.
+Before performing a full import it can be a good idea to scan the seismic SEG-Y file to learn its properties. Some of these properties will be transferred to the SEG-Y import tool. 
+
+The scanner allows you to:
+
+* Visually inspect the file headers for useful metadata
+* Inspect any trace header to learn properties like byte positions to be set during import
+* Preview the navigation in the map directly from the SEG-Y file
 
 To open the SEG-Y scanner:
+
 1) In the Ground Model toolbar, click the button **SEG-Y Scanner**. The scanner window will open.
 2) In the scanner window click **Browse** to select the SEG-Y file. Although the import tool only supports 2D seismics the scanner supports both 2D and 3D seismics.
 3) The **File Headers** tab in the scanner window will show the contents of the textual and binary headers. Click a row in the binary header table to view any extended information for that entry.
@@ -89,6 +96,14 @@ To open the SEG-Y scanner:
    * Elevation scalar
    * Shotpoint scalar
 
+The scanner makes it possible to preview the seismic navigation in the map before performing a full import. Visually verifying that the navigation ends up in the right place on the map can be a useful QC tool. The preview works by reading the navigation coordinates directly from the SEG-Y file and displaying them in the map.
+
+To preview the navigation:
+1) Click the **Map Preview** tab
+2) Choose the coordinate system that applies to the SEG-Y file.
+3) Choose a target map. Note that the map must be activated before it is displayed in the pulldown meny.
+4) When choosing coordinate byte positions the trace header table should give you a good indication of which to apply. 
+5) Click the **View** button. The navigation will appear in the target map. 
 
 ### Loading seismics
 
