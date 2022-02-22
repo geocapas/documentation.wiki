@@ -96,7 +96,7 @@ To open the SEG-Y scanner:
    * Elevation scalar
    * Shotpoint scalar
 
-The scanner makes it possible to preview the seismic navigation in the map before performing a full import. Visually verifying that the navigation ends up in the right place on the map can be a useful QC tool. The preview works by reading the navigation coordinates directly from the SEG-Y file and displaying them in the map.
+The scanner makes it possible to preview the seismic navigation in the map before performing a full import. Visually verifying that the navigation ends up in the right place can be a useful QC tool. The preview works by reading the navigation coordinates directly from the SEG-Y file and displaying them in the map.
 
 To preview the navigation:
 1) Click the **Map Preview** tab
