@@ -187,7 +187,9 @@ You can also view the individual log curves in the dedicated log curve viewer:
 3) Right-click the borehole item or one of its logs and click **View Logs**. The log curve viewer will appear. 
 4) To return to the scene view click the **3D** button in the toolbar.
 
+![ags_hkn_logs](https://user-images.githubusercontent.com/74328188/155153421-2c598985-389b-4ad8-b1c8-71e22c7b1cef.png)
 ### Z-referencing the AGS files
+
 
 AGS is mostly zero-referenced with repect to the top of the borehole. This applies to both the DEPTH measurements in the file and the Z coordinate that the import tool creates during import. This Z value is generally not the correct elevation with respect to the datum of the coordinate system. This means that if you attempt to display the log curves along with other data (that has correct, global Z coordinates) the zero-referenced Z values of the AGS measurements will be wrong. It is therefore important that this is adjusted before attempting to align the AGS logs with other, global datasets. 
 
