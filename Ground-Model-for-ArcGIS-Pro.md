@@ -54,23 +54,41 @@ To verify the install:
 
 # Loading and viewing data
 
-The following section will go through the steps for loading and viewing data supported by the GM Add-in. Most methods require a Geocap 2D or 3D viewer to be opened:
+The following section will go through the steps for loading and viewing data supported by the GM Add-in. Most methods require a Geocap viewer to be opened:
 
 To open a new Geocap viewer:
 
 1) Open the **Ground Model** toolbar.
 2) Open and activate (select) a map. The Geocap viewers will be attached to this map.
-3) In the Cross Section group click the **New 2D Viewer** button
+3) Click the **New Viewer** button
 4) or
-5) In the Scene group click the **New 3D Viewer** button
-6) The Geocap viewer will appear. The viewer tabs will be named after the map to which they belong.
+5) The Geocap viewer will appear. The viewer tab will be named after the map to which they belong.
 
-A map may have at most one 2D and one 3D viewer. You may create any number of maps in Pro, each of which can have a pair of 2D/3D windows attached. Closing the map will close the associated viewers.
+A map may have at most Geocap  one viewer. A viewer can contain windows for 2D, 3D and logs. You may create any number of maps in Pro, each of which can have one Geocap window attached. Closing the map will close the associated viewer.
 
 
 ## Seismics
 
 The GM supports the reading of SEG-Y 2D files using the tool **SEG-Y Reader**. This tool will create a feature class with each feature corresponding to the survey navigation. Samples, if read, will be created as separate raster files. The feature class will contain a field called `url` that contains the path to these rasters. The default location is within the same geodatabase in which the navigation is created.
+
+
+### Scanning seismics
+
+Before performing a full import it can be a good idea to scan the seismic SEG-Y file to learn its properties. Some of these properties will be transferred to the SEG-Y import tool. In particular you should make a note of where certain byte positions in the file are, such as for the navigation coordinates. This may vary from one SEG-Y file to another.
+
+To open the SEG-Y scanner:
+1) In the Ground Model toolbar, click the button **SEG-Y Scanner**. The scanner window will open.
+2) In the scanner window click **Browse** to select the SEG-Y file. Although the import tool only supports 2D seismics the scanner supports both 2D and 3D seismics.
+3) The **File Headers** tab in the scanner window will show the contents of the textual and binary headers. Click a row in the binary header table to view any extended information for that entry.
+4) The **Trace Header** tab show the contents of the trace headers. A SEG-Y file is mostly comprised of so-called traces, where a trace contains a header along with sample data. The current version of the scanner does not support viewing sample data. 
+5) To see extended information for a trace header click on the corresponding row in the trace header table on the left.
+6) Use the play-button to navigate trace-by-trace in the file. The trace table on the right will show trace header values for several traces at once, whereas the trace header table on the left will only show the current trace.
+7) To select which headers to display in the trace table check or uncheck the corresponding field in the trace header table. The corresponding column will appear or disappear in the trace table on the right.
+6) The **Apply Scalars** button will, when checked, apply a scalar multiplication to some of the fields in the trace header. This is for display purposes only, but gives an indication of the final values that will be used during import. The scalar itself is a number that is used as a multiplier (> 1) or divisor (< -1) to a header value to arrive at the final value. Examples of scalar are 
+   * Coordinate scalar
+   * Elevation scalar
+   * Shotpoint scalar
+
 
 ### Loading seismics
 
