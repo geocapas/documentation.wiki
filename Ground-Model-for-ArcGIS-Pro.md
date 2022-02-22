@@ -120,11 +120,10 @@ To preview the navigation:
 
 Once a SEG-Y file has been read and converted to a feature class the associated amplitudes can be viewed in the Geocap viewer. 
 
-
 To view the seismics from the map:
 1) Add the feature class with the navigation to the 2D map. You can do this by simply drag-and-drop from the Catalog.
 2) Create a Geocap viewer if none already exists.
-3) In the Geocap toolbar click the **Select** button in either the Scene or Cross section group, depending on viewer type.
+3) In the Geocap toolbar click the **Select** button in either the **Scene** or **Cross section** group. A **Scene** select will make the data appear in the 3D viewer only, while using **Select** in the **Cross section** group will also make the seismics appear in the 2D viewer.
 4) Click the seismic navigation line in the map. The select line should highlight. The data will appear after a few seconds.
 5) In the Geocap toolbar click the **Contents** button to open the Geocap TOC. Check or uncheck the seismic items
 6) Right-click the seismic TOC items to view more settings
@@ -170,7 +169,7 @@ To view the AGS feature classes in the native 2D/3D viewers of ArcGIS Pro just d
 
 [[/images/scene_well.png|AGS logs in ArcGIS Pro 3D scene]]
 
-To view the AGS data in the Geocap 3D viewer follow these steps:
+To view the AGS data in the Geocap viewer follow these steps:
 
 1) In the ArcGIS Pro Catalog, locate the  **LOCA** feature class in the AGS. This is the feature class that ends with the word **LOCA** 
 2) Drag-and-drop the **LOCA** feature class onto the Geocap viewer
@@ -188,6 +187,7 @@ You can also view the individual log curves in the dedicated log curve viewer:
 
 
 ![ags_hkn_logs](https://user-images.githubusercontent.com/74328188/155153421-2c598985-389b-4ad8-b1c8-71e22c7b1cef.png)
+
 ### Z-referencing the AGS files
 
 
