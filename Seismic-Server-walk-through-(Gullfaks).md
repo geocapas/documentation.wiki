@@ -64,11 +64,19 @@ Whenever you publish seismic navigation as a map service, make sure to enable  t
 
 ## Publishing Seismic Data
 
-Now that we have both the client and server installed it's time to publish some seismic data. 
+Now that we have both the client and server installed it's time to publish some seismic data. Publishing seismic data consists of these steps:
+
+1) Copy the actual seismic data (ZGY or raster files) to the server, or to a location the server access. 
+2) Using ArcGIS Desktop, create a map with the corresponding outline or navigation. 
+3) In the URL column of each feature class, update the URL to match the location of the data files in 1)
+4) Publish the features as a regular map service.
+
+Let's go through each of these in turn.
 
 1) Open ArcGIS Pro or ArcMap
 2) Locate the Gullfaks GDB in the bundle (Gullfaks is the name of an oil field in the North Sea). 
 3) Create a new map
-4) Add 
+4) Add the feature class called SeismicCubes. This contains the outlines for the seismic 3D volumes (only one in this case).
+5) Add the feature class called SeismicLines. This contains the navigation for the 2D lines (only one in this case). 
 
 
