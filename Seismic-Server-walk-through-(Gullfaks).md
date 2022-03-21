@@ -1,6 +1,6 @@
 ## About this document
 
-This document is a practical guide to the installation of Geocap Seismic Server and web client as well as getting some data published. The data will be from the Gullfaks Petrel project which contains seismics, wells and surfaces. 
+This document is a practical guide to the installation of Geocap Seismic Server and web client. It will also guide you through getting subsurface data published and displayed. The data used will be from the Gullfaks Petrel project which contains seismics, wells and surfaces. 
 
 ## Prerequisites
 
