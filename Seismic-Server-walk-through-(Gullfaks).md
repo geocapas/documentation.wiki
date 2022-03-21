@@ -47,6 +47,21 @@ You just made your first Geocap App ! Let's add some some data.
 7) Click Peon -> "..." -> Settings . Experiment with the various display options. 
 
 
+## Installing the seismic server. 
+
+You will now install the Seismic Server on your ArcGIS Server, which allows you to host your own seismic data. 
+
+To install seismic server:
+
+1) Locate the SOE file in the Software -> Seismic Server folder in the bundle. This is the software that you will install on the server. 
+2) There are two SOE files. For ArcMap, choose SeismicServer.soe. For ArcGIS Pro, choose SeismicServer_ent.soe.
+3) Open the Manager page for your ArcGIS Server. Click Site -> Extensions. 
+4) Click the Add Extension button and add the SOE file. 
+5) The Seismic Server is not installed.
+
+Whenever you publish seismic navigation as a map service, make sure to enable  the Seismic Server extension for that map service. You can do this either when publishing or later by accessing the Capabilities page for your Map Service.
+
+
 
 
 
