@@ -62,6 +62,13 @@ To install seismic server:
 Whenever you publish seismic navigation as a map service, make sure to enable  the Seismic Server extension for that map service. You can do this either when publishing or later by accessing the Capabilities page for your Map Service.
 
 
+## Publishing Seismic Data
 
+Now that we have both the client and server installed it's time to publish some seismic data. 
+
+1) Open ArcGIS Pro or ArcMap
+2) Locate the Gullfaks GDB in the bundle (Gullfaks is the name of an oil field in the North Sea). 
+3) Create a new map
+4) Add 
 
 
