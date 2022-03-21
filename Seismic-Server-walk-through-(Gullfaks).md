@@ -18,9 +18,35 @@ Please contact info@geocap.no for information on how to access this.
 
 ## Installing the web client
 
+The web client has two parts : The Web App Builder widget, and the Geocap Javascript client. The widgets plugs into the web app builder application and hosts the Geocap Javascript client, which manages the visualization.
+
 1) From the bundle, locate the file **GeocapViewer.zip** 
 2) Copy the zip file to a web server and unzip
-3) Follow the Esri's instructions for registering the custom widget : https://enterprise.arcgis.com/en/web-appbuilder/latest/create-apps/add-custom-widgets.htm
+3) Follow Esri's instructions for registering the custom widget : https://enterprise.arcgis.com/en/web-appbuilder/latest/create-apps/add-custom-widgets.htm
+
+That's it ! Now lets build a Web App builder application in order to test the client. 
+
+1) Login to your ArcGIS Portal and go to Contents. 
+2) Click Create -> Web App and create a 2D web app. 
+3) In the web app interface select the Dashboard theme.
+4) Click Modify Layout and remove all but one widget. Arrange it so that you have the widget to the left and the map to the right.
+5) Goto the Web App builder Widgets section and click one of the empty slots. A dialog will appear that show a selection of built-in widgets. 
+6) Select the Custom pane and click the Geocap widget, named S3 (The name S3 originates from the widgets early days as a Seismic 3D viewer).
+7) In the field containing the URL to the Geocap JS library, enter : https://geocap.geodata.no/api/2.2/geocap.2.2.85.js
+8) Click OK.
+9) Save the app and click Launch. The app will launch in a new tab. 
+
+You just made your first Geocap App ! Let's add some some data. 
+
+1) In the toolbar click the '+' button.
+2) In the dialog that opens enter the following URL : https://geocap.geodata.no/arcgis/sharing/servers/4a8bb17c1e9e49918be96061e35c5bf5/rest/services/seismicportal/MapServer/6
+3) Click OK. 
+4) When the data is loaded, expand the top-level item in the table-of-contents. The element denoting the Peon 3D volume will show. 
+5) Check the Peon item and wait for the data to load. You may also click "..." -> Zoom on the item itself.
+6) After the seismic 3D volume appears click on the Peon text itself. A dialog with inline, crossline and timeslice sliders will appear. Use these to navigate in the cube. 
+7) Click Peon -> "..." -> Settings . Experiment with the various display options. 
+
+
 
 
 
