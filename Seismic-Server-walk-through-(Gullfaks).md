@@ -101,4 +101,19 @@ The hard part is done. You can now create a map with your newly published seismi
 4) In the map, click on the seismics in the map. A popup meny will appear
 5) Click the three dots "..." at the bottom of the popup menu and click Display in 3D. The data will appear in the 3D viewer. 
 
+## Wells and logs
+
+The Petrel plugin exports wellheaders, boreholes, logs and welltops into feature classes. This data from the Gullfaks dataset is included in the bundle. This data is published just like any other feature classes. They do not require the seismic server to be displayed, but you will need the Geocap web client to unpack and display the well data correctly.
+
+It is up to you to include the well-related layers in the same map as the seismics or start with an empty map.
+
+To publish Petrel wells and logs:
+
+1) From the bundle, add all the well-related feature classes and tables to the map. They are named Boreholes, DictionaryColorTables, Wellheads, WellLogs, WellTops. 
+2) In the Pro table-of-contents, check the WellHeads layer, but keep the others unchecked. 
+3) Publish the map as a web layer.
+4) To display the wells, either
+   * Click a well header in the map 
+   * or
+   * add the URL of the WellHeads layer to the viewer using the '+' button in the toolbar.
 
