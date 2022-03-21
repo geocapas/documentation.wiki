@@ -32,7 +32,7 @@ That's it ! Now lets build a Web App builder application in order to test the cl
 4) Click Modify Layout and remove all but one widget. Arrange it so that you have the widget to the left and the map to the right.
 5) Goto the Web App builder Widgets section and click one of the empty slots. A dialog will appear that show a selection of built-in widgets. 
 6) Select the Custom pane and click the Geocap widget, named S3 (The name S3 originates from the widgets early days as a Seismic 3D viewer).
-7) In the field containing the URL to the Geocap JS library, enter : https://geocap.geodata.no/api/2.2/geocap.2.2.85.js
+7) In the field containing the URL to the Geocap JS library, enter : https://geocap.geodata.no/api/2.2/geocap.2.2.86.js
 8) Click OK.
 9) Save the app and click Launch. The app will launch in a new tab. 
 
