@@ -73,23 +73,23 @@ Now that we have both the client and server installed it's time to publish some 
 
 Let's go through each of these in turn.
 
-1) In the bundle. locate the ZGY files 
-1) Open ArcGIS Pro or ArcMap. The rest of  this documentation assumes Pro. 
-2) Locate the Gullfaks GDB in the bundle (Gullfaks is the name of an oil field in the North Sea). 
-3) Create a new map
-4) Add the feature class called SeismicCubes. This contains the outlines for the seismic 3D volumes (only one in this case).
-5) Open the attribute table. In the URL field enter the url corresponding to the ZGY file copied to the server. Note that in practice this will be filename-like url's. As an example, if the ZGY file myvolume.zgy was placed in a folder called c:/mydata the URL will be file://c:/mydata/myvolume.zgy.
+1) In the bundle. locate the ZGY file in the zgy folder.
+2) Open ArcGIS Pro or ArcMap. The rest of  this documentation assumes Pro. 
+3) Locate the Gullfaks GDB in the bundle (Gullfaks is the name of an oil field in the North Sea). 
+4) Create a new map
+5) Add the feature class called SeismicCubes. This contains the outlines for the seismic 3D volumes (only one in this case).
+6) Open the attribute table. In the URL field enter the url corresponding to the ZGY file copied to the server. Note that in practice this will be filename-like url's. As an example, if the ZGY file myvolume.zgy was placed in a folder called c:/mydata the URL will be file://c:/mydata/myvolume.zgy.
 
-5) Add the feature class called SeismicLines. This contains the navigation for the 2D lines (only one in this case). 
-6) Edit the URL in the same way as the ZGY file. Remembver 
-7) Click Edit in the Pro toolbar and Save
-8) Login to the ArcGIS Server from Pro.
-8) Click Share -> Web Layer -> Publish Web Layer. 
-9) In the publishing configuration panel enter parameters as you would usually do. However ensure that Seismic Server is checked  in the Configuration tab.
-10) Complete the publishing process. 
-11) Once complete access the map service and locate the URL's to the 2D and 3D seismic features
-12) In the web client installed earlier, click the "+" button in the toolbar and add the URLs. 
-13) Verify that the data is displayed as expected.
+7) Add the feature class called SeismicLines. This contains the navigation for the 2D lines (only one in this case). 
+8) Edit the URL in the same way as the ZGY file. Remembver 
+9) Click Edit in the Pro toolbar and Save
+10) Login to the ArcGIS Server from Pro.
+11) Click Share -> Web Layer -> Publish Web Layer. 
+12) In the publishing configuration panel enter parameters as you would usually do. Ensure that Seismic Server is checked  in the Configuration tab.
+13) Complete the publishing process. 
+14) Once complete access the map service and locate the URL's to the 2D and 3D seismic layers.
+15) In the web client installed earlier, click the "+" button in the toolbar and add the URLs. 
+16) Verify that the data is displayed as expected.
 
 ## Making a map
 
@@ -105,7 +105,7 @@ The hard part is done. You can now create a map with your newly published seismi
 
 The Petrel plugin exports wellheaders, boreholes, logs and welltops into feature classes. This data from the Gullfaks dataset is included in the bundle. This data is published just like any other feature classes. They do not require the seismic server to be displayed, but you will need the Geocap web client to unpack and display the well data correctly.
 
-It is up to you to include the well-related layers in the same map as the seismics or start with an empty map.
+It is up to you if you want to include the well-related layers in the same map as the seismics or start with an empty map.
 
 To publish Petrel wells and logs:
 
