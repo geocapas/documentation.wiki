@@ -117,3 +117,8 @@ To publish Petrel wells and logs:
    * or
    * add the URL of the WellHeads layer to the viewer using the '+' button in the toolbar.
 
+## Surfaces
+
+Surface-like datasets are export to single-band geotiff files by the plugin. Examples of surfaces are horizons and seafloors. 
+
+To make surfaces part of your visualization model you should publish them as Image Services. The web client has built in support for reading image services.
