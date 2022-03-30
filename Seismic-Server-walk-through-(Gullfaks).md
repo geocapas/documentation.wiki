@@ -30,7 +30,7 @@ That's it ! Now lets build a Web App builder application in order to test the cl
 2) Click Create -> Web App and create a 2D web app. 
 3) In the web app interface select the Dashboard theme.
 4) Click Modify Layout and remove all but one widget. Arrange it so that you have the widget to the left and the map to the right.
-5) Goto the Web App builder Widgets section and click one of the empty slots. A dialog will appear that show a selection of built-in widgets. 
+5) Goto the Web App builder Widgets section and click the empty widget slot at the top. A dialog will appear that show a selection of built-in widgets. 
 6) Select the Custom pane and click the Geocap widget, named S3 (The name S3 originates from the widgets early days as a Seismic 3D viewer).
 7) In the field containing the URL to the Geocap JS library, enter : https://geocap.geodata.no/api/2.2/geocap.2.2.89.js
 8) Click OK.
