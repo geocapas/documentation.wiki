@@ -119,4 +119,23 @@ To publish Petrel wells and logs:
 
 Surface-like datasets are export to single-band geotiff files by the plugin. Examples of surfaces are horizons and seafloors. 
 
-To make surfaces part of your visualization model you should publish them as Image Services. The web client has built in support for reading image services.
+To make surfaces part of your visualization model:
+1) Calculate statistics and pyramids on the rasters
+2) Publish them as Image Services. The web client has built in support for reading image services.
+3) To view the rasters click the **+** button in the toolbar and add the Image Service URL to the scene.
+4) If the rasters have been added to the map they can be added by clicked the **+** button and click **Add data from Map -> Rasters**
+
+## Saving scenes
+
+Once you have added data to the Geocap viewer you can save the scene so as to make it easy to retrieve later. 
+
+To save and restore a scene proceed as follows:
+
+1) Build the scene using any of the methods mentioned earlier in this post. Data can be added using either the **+** button in the toolbar or by clicking on the data in the map. Note that for protected data we recommend that the data is either added to the map beforehand or to the **Contents** section in the Portal, possibly with the option of saving the user credentials. The new URL's produced by the portal can then be added to the viewer.
+2) In the Geocap toolbar click the **Bookmark** button to save scenes. They will appear as thumbnails along the lower half of the viewer. Click a thumbnail to jump to that view directly
+3) When you are done building the scene click the **Download Scene** button in the toolbar to download the scene file.
+4) In the Web App Builder edit the Geocap Viewer widget. 
+5) In the section called **Startup Scene** upload the scene file. 
+6) Save and re-launch the app. The app will now show the scene automatically at startup.
+
+
