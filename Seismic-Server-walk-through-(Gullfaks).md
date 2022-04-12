@@ -78,15 +78,16 @@ Let's go through each of these in turn.
 5) Add the feature class called SeismicCubes. This contains the outlines for the seismic 3D volumes (only one in this case).
 6) Open the attribute table. In the URL field enter the url corresponding to the ZGY file copied to the server. Note that in practice this will be filename-like url's. As an example, if the ZGY file myvolume.zgy was placed in a folder called c:/mydata the URL will be file://c:/mydata/myvolume.zgy. Remember to save your edits by clicking **Save** in the **Edit** toolbar.
 7) We will now repeat this procedure with the 2D seismics. In the ArcGIS Pro catalog, locate the raster tif files in the **GullfaksExport/seismic** folder. Right-click to calculate statistics and create pyramids.
-8) Add the feature class called SeismicLines. This contains the navigation for the 2D lines (only one in this case). 
-9) Edit the URL in the same way as the ZGY file. Remember to save your edits.
-10) Login to the ArcGIS Server from Pro.
-11) Click Share -> Web Layer -> Publish Web Layer. 
-12) In the publishing configuration panel enter parameters as you would usually do. Ensure that Seismic Server is checked  in the Configuration tab.
-13) Complete the publishing process. 
-14) Once complete access the map service and locate the URL's to the 2D and 3D seismic layers.
-15) In the web client installed earlier, click the "+" button in the toolbar and add the URLs. 
-16) Verify that the data is displayed as expected.
+8) Copy the raster files to a server or server-accessible location like you did with the ZGY file. Make a note of the path.
+9) Add the feature class called SeismicLines. This contains the navigation for the 2D lines (only one in this case). 
+10) Edit the URL in the same way as the ZGY file. Remember to save your edits.
+11) Login to the ArcGIS Server from Pro.
+12) Click Share -> Web Layer -> Publish Web Layer. 
+13) In the publishing configuration panel enter parameters as you would usually do. Ensure that Seismic Server is checked  in the Configuration tab.
+14) Complete the publishing process. 
+15) Once complete access the map service and locate the URL's to the 2D and 3D seismic layers.
+16) In the web client installed earlier, click the "+" button in the toolbar and add the URLs. 
+17) Verify that the data is displayed as expected.
 
 ## Making a map
 
