@@ -64,7 +64,7 @@ Whenever you publish seismic navigation as a map service, make sure to enable  t
 
 Now that we have both the client and server installed it's time to publish some seismic data. Publishing seismic data consists of these steps:
 
-1) Copy the actual seismic data (ZGY or raster files) to the server, or to a location the server access. 
+1) Copy the actual seismic data (ZGY or raster files) to the server, or to a location the server can access. 
 2) Using ArcGIS Desktop, create a map with the corresponding outline or navigation. 
 3) In the URL column of each feature class, update the URL to match the location of the data files in 1)
 4) Publish the features as a regular map service.
