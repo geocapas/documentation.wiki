@@ -76,7 +76,7 @@ Let's go through each of these in turn.
 3) Locate the Gullfaks GDB in the bundle (Gullfaks is the name of an oil field in the North Sea). 
 4) Create a new map
 5) Add the feature class called SeismicCubes. This contains the outlines for the seismic 3D volumes (only one in this case).
-6) Open the attribute table. In the URL field enter the url corresponding to the ZGY file copied to the server. Note that in practice this will be filename-like url's. As an example, if the ZGY file myvolume.zgy was placed in a folder called c:/mydata the URL will be file://c:/mydata/myvolume.zgy. Remember to save your edits by clicking **Save** in the **Edit** toolbar.
+6) Open the attribute table. In the URL field enter the url corresponding to the ZGY file copied to the server. Note that in practice this will be filename-like url's. As an example, if the ZGY file myvolume.zgy was placed in a folder called c:/mydata the URL will be file://c:/mydata/myvolume.zgy. Remember to save your edits by clicking **Save** in the **Edit** toolbar. If your files reside in shared storage please see the section on shared storage URL syntax at the end of this document.
 7) We will now repeat this procedure with the 2D seismics. In the ArcGIS Pro catalog, locate the raster tif files in the **GullfaksExport/seismic** folder. Right-click to calculate statistics and create pyramids.
 8) Copy the raster files to a server or server-accessible location like you did with the ZGY file. Make a note of the path.
 9) Add the feature class called SeismicLines. This contains the navigation for the 2D lines (only one in this case). 
@@ -137,5 +137,20 @@ To save and restore a scene proceed as follows:
 4) In the Web App Builder edit the Geocap Viewer widget. 
 5) In the section called **Startup Scene** upload the scene file. 
 6) Save and re-launch the app. The app will now show the scene automatically at startup.
+
+## A note on shared file access
+
+The URL field in the seismic feature classes supports shared files. If your file has the path
+
+**\\\myfolder\data.zgy**
+
+the corresponding URL should be one of
+
+*//myfolder/data.zgy*
+
+or 
+
+*file:////myfolder/data.zgy*
+
 
 
